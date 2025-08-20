@@ -1,38 +1,131 @@
-.App {
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #7cb1ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+}
+
+h1 {
+  color: #381d09;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.wishlist-container {
+  background: wheat;
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.wishlist-form {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.wishlist-form input {
+  font-family: 'Poppins', sans-serif;
+  flex: 1;
+  padding: 0.8rem;
+  border-radius: 15px;
+  border: 1px solid #7cb1ff;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: #381d09;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.wishlist-form button {
+  font-family: 'Poppins', sans-serif;
+  padding: 0.8rem 2rem;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+
+.wishlist-form button:hover {
+  background: #45a049;
+  transition: background 0.2s;
+}
+
+.wishlist-list {
   display: flex;
   flex-direction: column;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.wishlist-list li {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 0.8rem 1rem;
+  border: 1px solid #7cb1ff;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: capitalize;
+  color: #381d09;
+}
+
+.wishlist-list li:hover {
+  background: #f9f9f9;
+}
+
+.wishlist-list li.bought span {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.wishlist-list button {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: lowercase;
+  border: none;
+  background: #f1372a;
   color: white;
+  padding: 0.5rem 0.8rem;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.wishlist-list button:hover {
+  background: #d12626;
+  transition: background 0.2s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+p {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.wishlist-list li span {
+  color: #381d09;
+}
+
+input::placeholder {
+  color: transparent;
 }
